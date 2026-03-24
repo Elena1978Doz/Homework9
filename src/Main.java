@@ -10,7 +10,7 @@ void main() {
             System.out.println("Сегодня пятница," + day + "-е число. Необходимо подготовить отчет. ");
         }
     }
-    //System.out.println("Задача2");
+    //System.out.println("Задача 2");
     int distanceCovered = 0;
     int step = 500;
     int marathonDistance = 42195;
