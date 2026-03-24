@@ -1,7 +1,7 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //System.out.println("Задача1");
+    //System.out.println("Задача 1");
     int firstFriday = 5;
     System.out.println(" Напоминание о сдачи отчета !");
     System.out.println("================================");
